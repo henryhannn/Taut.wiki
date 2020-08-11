@@ -46,4 +46,4 @@
 | `updated_at`      | datetime  | not null                       |
 * `user_id` references `users`
 * `channel_id` references `channels`
-* index on `[user_id, channel_id] unique: true`
+* index on `[:user_id, :channel_id] unique: true`
