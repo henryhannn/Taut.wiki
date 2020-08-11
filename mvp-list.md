@@ -21,5 +21,5 @@
    * User can create direct message chat rooms with multiple people
    * Only the users in the direct message chat room have access to the messages
 
-### 6. Production README (0.5 days)
+### 7. Production README (0.5 days)
 
