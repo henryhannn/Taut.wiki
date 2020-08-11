@@ -1,6 +1,22 @@
 ```js
 {
   entities: {
+    users: {
+      1: {
+        id: 1,
+        email: "test1@test.com",
+        full_name: "Henry Han",
+        authoredMessageIds: [1, 2],
+        channelMembershipIds: [1]
+      },
+      2: {
+        id: 2,
+        email: "test2@test.com",
+        full_name: "Irene Bae",
+        authoredMessageIds: [3],
+        channelMembershipIds: [1]
+      }
+    },
     messages: {
       1: {
         id: 1,
@@ -21,22 +37,6 @@
         channelId: 1
       }
     },
-    users: {
-      1: {
-        id: 1,
-        email: "test1@test.com",
-        full_name: "Henry Han",
-        authoredMessageIds: [1, 2],
-        channelMembershipIds: [1]
-      },
-      2: {
-        id: 2,
-        email: "test2@test.com",
-        full_name: "Irene Bae",
-        authoredMessageIds: [3],
-        channelMembershipIds: [1]
-       },
-    },
     channels: {
       1: {
         id: 1,
@@ -44,13 +44,13 @@
         userIds: [1, 2],
         messageIds: [1, 2, 3]
       }
-    }
+    },
     memberships: {
       1: {
         id: 1,
         userId: 1,
         channelId: 1
-      }
+      },
       2: {
         id: 2,
         userId: 2,
