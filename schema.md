@@ -27,7 +27,7 @@
 * index on `author_id`
 * index on `channel_id`
 
-## 'channels'
+## `channels`
 | column name       | data type | details                        |
 |:----------------- |:--------- |:------------------------------ |
 | `id`              | integer   | not null, primary key          |
@@ -36,7 +36,7 @@
 | `updated_at`      | datetime  | not null                       |
 * index on `name`
 
-## 'memberships`
+## `memberships`
 | column name       | data type | details                        |
 |:----------------- |:--------- |:------------------------------ |
 | `id`              | integer   | not null, primary key          |
