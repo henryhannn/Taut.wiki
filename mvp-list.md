@@ -13,9 +13,13 @@
    * Other users can be added to these channels
    * Show all the members within each channel
 
-### 5. Single person DM, and Multi-person DM (2 days)
-   * User can create direct message chat rooms with a single person or multiple people
-   * Only the users in these direct message chat rooms have access to the messages within these rooms
+### 5. Single person DM (1 day)
+   * User can create direct message chat rooms with a single person
+   * Only the users in the direct message chat room have access to the messages
+
+### 6. Team or Multi-person DM (1 day)
+   * User can create direct message chat rooms with multiple people
+   * Only the users in the direct message chat room have access to the messages
 
 ### 6. Production README (0.5 days)
 
