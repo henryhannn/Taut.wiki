@@ -1,4 +1,4 @@
-## Slack Clone Database Schema
+# Slack Clone Database Schema
 ## `users`
 | column name       | data type | details                   |
 |:----------------- |:--------- |:------------------------- |
