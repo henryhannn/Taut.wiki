@@ -6,4 +6,4 @@ Welcome to the slack_clone wiki!
    * [Schema](https://github.com/henryhannn/slack_clone/wiki/schema)
    * [Sample State](https://github.com/henryhannn/slack_clone/wiki/sample-state)
    * [Frontend Routes](https://github.com/henryhannn/slack_clone/wiki/frontend-routes)
-   * [Backend Routes]
+   * [Backend Routes](https://github.com/henryhannn/slack_clone/wiki/backend-routes)
