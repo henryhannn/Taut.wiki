@@ -15,7 +15,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `SessionForm`
 * `/users/:userId`
    * `ProfileComponent`
-* `channels/new`
+* `/channels/new`
    * `ChannelForm`
-* `channels/:channelId`
+* `/channels/:channelId`
    * `ChannelShow`
+* `/messages/new`
+   * `MessageForm`
+* `/messages/:messageId`
+   * `MessageShow`
+* `/messages/:messageId/edit`
+   * `MessageForm`
