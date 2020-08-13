@@ -13,3 +13,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `SessionForm`
 * `/signup`
    * `SessionForm`
+* `/users/:userId`
+   * `ProfileComponent`
+* `channels/new`
+   * `ChannelForm`
+* `channels/:channelId`
+   * `ChannelShow`
