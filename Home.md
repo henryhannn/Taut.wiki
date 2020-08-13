@@ -1,6 +1,7 @@
 Welcome to the slack_clone wiki!
 
 # Slack Clone Design Documents
+[Slack Clone Demo]
    * [MVP List](https://github.com/henryhannn/slack_clone/wiki/mvp-list)
    * [Schema](https://github.com/henryhannn/slack_clone/wiki/schema)
    * [Sample State](https://github.com/henryhannn/slack_clone/wiki/sample-state)
