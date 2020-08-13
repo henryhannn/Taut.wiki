@@ -5,5 +5,5 @@ Welcome to the slack_clone wiki!
    * [MVP List](https://github.com/henryhannn/slack_clone/wiki/mvp-list)
    * [Schema](https://github.com/henryhannn/slack_clone/wiki/schema)
    * [Sample State](https://github.com/henryhannn/slack_clone/wiki/sample-state)
-   * [Frontend Routes]
+   * [Frontend Routes](https://github.com/henryhannn/slack_clone/wiki/frontend-routes)
    * [Backend Routes]
