@@ -19,9 +19,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `ChannelForm`
 * `/channels/:channelId`
    * `ChannelShow`
-* `/messages/new`
-   * `MessageForm`
 * `/messages/:messageId`
    * `MessageShow`
-* `/messages/:messageId/edit`
-   * `MessageForm`
