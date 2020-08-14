@@ -5,16 +5,12 @@
       1: {
         id: 1,
         email: "test1@test.com",
-        fullName: "Henry Han",
-        authoredMessageIds: [1, 2],
-        channelMembershipIds: [1]
+        fullName: "Henry Han"
       },
       2: {
         id: 2,
         email: "test2@test.com",
-        fullName: "Irene Bae",
-        authoredMessageIds: [3],
-        channelMembershipIds: [1]
+        fullName: "Irene Bae"
       }
     },
     messages: {
@@ -40,9 +36,7 @@
     channels: {
       1: {
         id: 1,
-        name: "general",
-        userIds: [1, 2],
-        messageIds: [1, 2, 3]
+        name: "general"
       }
     },
     memberships: {
