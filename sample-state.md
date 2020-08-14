@@ -33,7 +33,7 @@
       3: {
         id: 3,
         body: "this is an amazing slack clone",
-        author_id: 2,
+        authorId: 2,
         channelId: 1
       }
     },
