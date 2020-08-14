@@ -5,14 +5,14 @@
       1: {
         id: 1,
         email: "test1@test.com",
-        full_name: "Henry Han",
+        fullName: "Henry Han",
         authoredMessageIds: [1, 2],
         channelMembershipIds: [1]
       },
       2: {
         id: 2,
         email: "test2@test.com",
-        full_name: "Irene Bae",
+        fullName: "Irene Bae",
         authoredMessageIds: [3],
         channelMembershipIds: [1]
       }
