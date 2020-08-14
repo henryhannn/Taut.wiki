@@ -10,7 +10,7 @@ Slack Clone (place holder name), a Slack clone, is a messenger application that 
    * Messages entered will appear live on the site
 
 ### 4. Channels (2 days)
-   * User can create channels
+   * CRUD feature: Users can create, read, update and delete channels
    * Other users can be added to these channels
    * Show all the members within each channel
 
