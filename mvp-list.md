@@ -1,4 +1,4 @@
-Slack Clone (place holder name), a Slack clone, is a messenger application that allows users to message other users live, through chat rooms or direct messages.
+Taut, a Slack clone, is a messenger application that allows users to message other users live, through chat rooms or direct messages.
 ### 1. Host on Heroku
 
 ### 2. New account creation, login, and demo login (2 days)
