@@ -1,4 +1,4 @@
-# Slack Clone Database Schema
+# Taut Database Schema
 ## `users`
 | column name       | data type | details                   |
 |:----------------- |:--------- |:------------------------- |
