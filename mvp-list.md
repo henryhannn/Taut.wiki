@@ -10,17 +10,7 @@ Taut, a Slack clone, is a messenger application that allows users to message oth
    * Messages entered will appear live on the site
 
 ### 4. Channels (2 days)
-   * CRUD feature: Users can create, read, update and delete channels
-   * Other users can be added to these channels
-   * Show all the members within each channel
+   * Users can create channels
 
-### 5. Single person DM (1 day)
-   * User can create direct message chat rooms with a single person
-   * Only the users in the direct message chat room have access to the messages
-
-### 6. Team or Multi-person DM (1 day)
-   * User can create direct message chat rooms with multiple people
-   * Only the users in the direct message chat room have access to the messages
-
-### 7. Production README (0.5 days)
+### 5. Production README (0.5 days)
 
